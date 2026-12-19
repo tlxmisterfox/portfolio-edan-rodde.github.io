@@ -106,7 +106,9 @@
     // ============ SNAPSHOT DES CARTES EXISTANTES ============
     function extractFields(card) {
         const f = {};
-        Object.keys(DATA_ATTR_MAP).forEach(k => { f[k] = card.dataset[k] || ''; });
+        // On lit directement l'attribut HTML (data-image, data-image2, data-image-caption...) :
+        // dataset['modalImage'] correspondait à data-modal-image et faisait perdre les images au rendu.
+        Object.keys(DATA_ATTR_MAP).forEach(k => { f[k] = card.getAttribute(DATA_ATTR_MAP[k]) || ''; });
         return f;
     }
 
@@ -131,7 +133,13 @@
         return { selector: category === 'pro' ? '.projects-grid' : '.school-projects-grid', category, cards };
     }
 
+    // Titres de toutes les cartes présentes dans le HTML (toutes les grilles de la page)
+    let BUILTIN_TITLES = [];
+
     function snapshotAll() {
+        BUILTIN_TITLES = Array.from(document.querySelectorAll('[data-project="true"]'))
+            .map(c => (c.getAttribute('data-title') || '').trim().toLowerCase())
+            .filter(Boolean);
         const proGrid = document.querySelector('.projects-grid');
         const schoolGrid = document.querySelector('.school-projects-grid');
         const s1 = snapshotGrid(proGrid, 'pro');
@@ -241,7 +249,9 @@
                     : buildSchoolCardHTML(snap.key, fields, icon, snap.htmlId);
                 grid.insertAdjacentHTML('beforeend', html);
             });
-            data.additions.filter(a => a.category === gridSnap.category).forEach(a => {
+            const norm = s => String(s || '').trim().toLowerCase();
+            const builtinTitles = new Set(BUILTIN_TITLES.filter(t => !data.deletions.some(d => norm(d) === t)));
+            data.additions.filter(a => a.category === gridSnap.category && !builtinTitles.has(norm(a.fields && a.fields.title))).forEach(a => {
                 const html = gridSnap.category === 'pro'
                     ? buildProCardHTML(a.key, a.fields, null, a.coverImage, null)
                     : buildSchoolCardHTML(a.key, a.fields, null, null);

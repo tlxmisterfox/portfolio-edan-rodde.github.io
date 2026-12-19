@@ -5190,3 +5190,27 @@ html, body {
         margin-right: 0.5rem !important;
     }
 }
+
+
+/* Logos (Shift 89, Power Automate, Guacamole, Zabbix) : entièrement visibles dans la vignette ronde, sans recadrage */
+.project-image img:is([src*="shift89"], [src*="power_automate"], [src*="Apache_Guacamole"], [src*="zabbix_"]) {
+    object-fit: contain;
+    background: #ffffff;
+    padding: 26px;
+    box-sizing: border-box;
+}
+
+
+/* Icônes dessinées en traits : la règle .icon-svg (fill: currentColor; stroke: none) les transformait en carrés blancs */
+svg.icon-svg[fill="none"] {
+    fill: none;
+    stroke: currentColor;
+}
+
+/* Logos intégrés en SVG (data URI) dans les vignettes rondes */
+.project-image img[src^="data:image/svg"] {
+    object-fit: contain;
+    background: #ffffff;
+    padding: 26px;
+    box-sizing: border-box;
+}

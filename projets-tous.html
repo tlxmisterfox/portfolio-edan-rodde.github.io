@@ -99,6 +99,11 @@
                     <li class="dropdown-separator"><span>— Semestre 3 —</span></li>
                     <li><a href="projets-scolaires.html#projet-travail-collaboratif">Travail collaboratif</a></li>
                     <li><a href="projets-scolaires.html#projet-administration-windows">Administration Windows</a></li>
+                    <li><a href="projets-scolaires.html#projet-glpi">GLPI</a></li>
+                    <li><a href="projets-scolaires.html#projet-exchange">Messagerie Exchange</a></li>
+                    <li><a href="projets-scolaires.html#projet-nagios-s3">Supervision Nagios (S3)</a></li>
+                    <li><a href="projets-scolaires.html#projet-vpn">VPN site à site</a></li>
+                    <li><a href="projets-scolaires.html#projet-mfa">Authentification multi-facteurs</a></li>
                 </ul>
             </li>
             <li><a href="experiences.html">Expériences</a></li>
@@ -165,7 +170,7 @@
             </h2>
             <div class="projects-grid">
                 <!-- Projet Pro 1 -->
-                <div id="projet-raspberry" class="project-card reveal delay-1" data-project="true" data-title="Kiosque Raspberry Pi"
+                <div id="projet-raspberry" class="project-card reveal delay-1" data-project="true" data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1765110955/images_zyxhcs.png" data-image-caption="Raspberry Pi — kiosque d'affichage d'informations" data-title="Kiosque Raspberry Pi"
                     data-status="Terminé" data-year="2024-2025" data-hours="~30h"
                     data-resources="Raspberry Pi OS|Chromium (mode kiosque)|Scripts Shell|Documentation Raspberry Pi"
                     data-module="Stage en entreprise BAC CIEL – Hall 32"
@@ -209,7 +214,7 @@
                 </div>
 
                 <!-- Projet Pro 2 -->
-                <div id="projet-nagios" class="project-card reveal delay-2" data-project="true" data-title="Supervision Nagios"
+                <div id="projet-nagios" class="project-card reveal delay-2" data-project="true" data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1765110955/nagios_w4chml.png" data-image-caption="Nagios — supervision de l'infrastructure réseau" data-title="Supervision Nagios"
                     data-status="Terminé" data-year="2024-2025" data-hours="~35h"
                     data-resources="Nagios Core|Linux (Debian)|SNMP|Serveur dédié|Postfix (alertes e-mail)"
                     data-module="Stage en entreprise BAC CIEL – Hall 32"
@@ -251,7 +256,7 @@
                 </div>
 
                 <!-- Projet Pro 3 -->
-                <div id="projet-hyperv" class="project-card reveal delay-3" data-project="true" data-title="Hyperviseur Hyper-V"
+                <div id="projet-hyperv" class="project-card reveal delay-3" data-project="true" data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1765110955/hypetv_wbz5of.png" data-image-caption="Hyper-V — hyperviseur sous Windows Server" data-title="Hyperviseur Hyper-V"
                     data-status="Terminé" data-year="2024-2025" data-hours="~10h"
                     data-resources="Windows Server 2019|Hyper-V|vSwitch|Migration physique vers VM"
                     data-module="Stage en entreprise BAC CIEL – Hall 32"
@@ -309,7 +314,7 @@
                     data-tasks="Recherche des causes du problème de communication|Tests de connectivité (ping, tracert)|Changement d'adressage IP"
                     data-tech="VLAN,Ping,Tracert,Adressage IP,Dépannage réseau">
                     <div class="project-image" aria-hidden="true">
-                        <img src="images/automates.svg" alt="Automates, switch et serveur sur un VLAN">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRmNDZlNSIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMTYiIHk9IjE2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMSIvPjxyZWN0IHg9IjIiIHk9IjE2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMSIvPjxyZWN0IHg9IjkiIHk9IjIiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxIi8+PHBhdGggZD0iTTUgMTZ2LTNhMSAxIDAgMCAxIDEtMWgxMmExIDEgMCAwIDEgMSAxdjMiLz48cGF0aCBkPSJNMTIgMTJWOCIvPjwvc3ZnPg==" alt="Automates, switch et serveur sur un VLAN">
                     </div>
                     <div class="project-content">
                         <h3>
@@ -330,17 +335,17 @@
                     data-status="Terminé" data-year="2026" data-hours="~40h"
                     data-resources="Microsoft Intune|HoloLens 2|Shift89|Support éditeur (visio + mails)"
                     data-module="Alternance BTS SIO 2ème année – Hall 32"
-                    data-description="Mise à jour des licences Shift 89 sur des casques HoloLens 2. Licence introuvable, car liée à chaque compte : nombreux échanges avec le service client, création d'un compte générique et recréation de l'arborescence qui avait disparu."
-                    data-context="Lors de mon alternance au sein de Hall 32, il y a eu un problème de licence introuvable sur les casques HoloLens 2 pour l'application Shift89 : chaque licence est liée à un compte."
+                    data-description="Réinstallation des casques HoloLens 2 de A à Z, paramétrage dans Intune, installation de Shift 89 et mise à jour des licences. Licence introuvable, car liée à chaque compte : nombreux échanges avec l'éditeur (visio + mails), création d'un compte générique et recréation de l'arborescence qui avait disparu. Création de tutoriels."
+                    data-context="Lors de mon alternance au sein de Hall 32, une demande est arrivée à la base pour un problème de licence introuvable sur les casques HoloLens 2 pour l'application Shift 89 : chaque licence est liée à un compte."
                     data-client="Hall 32 — Professeur"
                     data-needs="Remettre l'application disponible pour les utilisateurs|Séparer les comptes utilisateurs, formateur et administrateur"
                     data-docs-in="TP / cahier des charges"
-                    data-tasks="Échanges avec le service client de Shift 89|Création d'un compte générique|Recréation de l'arborescence qui avait disparu|Réinstallation des casques de A à Z|Configuration de paramètres dans Intune|Installation de l'application PC et casque|Mise à jour des licences et des applicatifs|Tests avec les utilisateurs"
+                    data-tasks="Échanges avec le service client de Shift 89|Création d'un compte générique|Recréation de l'arborescence qui avait disparu|Réinstallation des casques de A à Z|Configuration de paramètres dans Intune|Installation de l'application PC et casque|Attribution et mise à jour des licences et des applicatifs|Tests avec les utilisateurs"
                     data-docs-out="Documentation d'utilisation du casque et du compte|Documentation de mise à jour des licences et des applicatifs|Tutoriel utilisateur|Tutoriel d'installation"
                     data-difficulties="Manque de droits|Les utilisateurs pouvaient faire des modifications|La prise de contact avec Shift 89"
                     data-contributions="Prise en main d'une nouvelle application|Contact avec une autre entreprise"
-                    data-tech="Microsoft Intune,HoloLens 2,Shift89"
-                    data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1789108572/shift89_cecqrf.png">
+                    data-tech="Microsoft Intune,HoloLens 2,Shift89,Gestion d'outils Microsoft"
+                    data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1789108572/shift89_cecqrf.png" data-image-caption="Shift 89 — application installée sur les casques HoloLens 2">
                     <div class="project-image" aria-hidden="true">
                         <img src="https://res.cloudinary.com/dynbrtfxs/image/upload/v1789108572/shift89_cecqrf.png"
                             alt="Hololens 2 &amp; Shift 89">
@@ -361,12 +366,13 @@
                             </svg>
                             Hololens 2 &amp; Shift 89
                         </h3>
-                        <p>Mise à jour des licences Shift 89 sur des casques HoloLens 2. Licence introuvable, car liée à chaque compte : nombreux échanges avec le service client, création d'un compte générique et recréation de l'arborescence qui avait disparu.</p>
+                        <p>Réinstallation des casques HoloLens 2 de A à Z, paramétrage dans Intune, installation de Shift 89 et mise à jour des licences. Licence introuvable, car liée à chaque compte : nombreux échanges avec l'éditeur (visio + mails), création d'un compte générique et recréation de l'arborescence qui avait disparu. Création de tutoriels.</p>
                     </div>
                     <span class="click-hint">Cliquez pour plus de détails</span>
                 </div>
 
-                <div id="projet-bastion" class="project-card reveal delay-5" data-project="true" data-title="Bastion informatique (Apache Guacamole)"
+                <div id="projet-bastion" class="project-card reveal delay-5" data-project="true" data-image2="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTUwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTI1LjAwIDI3LjAwKSBzY2FsZSgyLjkxNjcpIj48cGF0aCBmaWxsPSIjMDAwMDAwIiBkPSJNMCAwbDExLjk1NSAyNEwyNCAwem0xMy4zNjYgNC44MjdoMS4zOTN2MS4zOGgtMS4zOTN6bS0yLjc3IDUuNTY5SDkuMjJWOC45OTNoMS4zODl6bTAtMi4wODdIOS4yMlY2LjkwNmgxLjM4OXptMC0yLjA4Nkg5LjIyVjQuODE5aDEuMzg5em0yLjA4NyA2LjI2M2gtMS4zNzdWMTEuMDhoMS4zODh6bTAtMi4wOWgtMS4zNzdWOC45OTNoMS4zODh6bTAtMi4wODdoLTEuMzc3VjYuOTA2aDEuMzg4em0wLTIuMDg2aC0xLjM3N1Y0LjgxOWgxLjM4OHptLjY4My42ODNoMS4zOTN2MS4zODloLTEuMzkzem0wIDMuNDc1VjguOTkzaDEuMzg5djEuMzg4WiIvPjwvZz48dGV4dCB4PSIxNjAuMCIgeT0iMTI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPkhhc2hpQ29ycCBWYXVsdDwvdGV4dD48L3N2Zz4="
+    data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405942/Apache_Guacamole_logo_srzxvh.png" data-image-caption="Apache Guacamole (bastion) et HashiCorp Vault (coffre-fort)" data-title="Bastion informatique (Apache Guacamole)"
                     data-status="Terminé" data-year="2026"
                     data-module="Alternance BTS SIO 2ème année – Hall 32 · Bloc 2 (D1, D2, D3)"
                     data-description="Étude du projet, choix de la solution Apache Guacamole puis mise en place de celle-ci. Sécurisation de la VM et de l'accès web (reverse proxy, HTTPS, MFA). Étude d'une liaison entre le bastion et un coffre-fort, puis mise en place de celui-ci avec HashiCorp Vault."
@@ -381,7 +387,7 @@
     data-contributions="Sécurisation d'une VM|Travail en mode projet"
                     data-tech="Apache Guacamole,HashiCorp Vault,Reverse proxy,HTTPS,MFA,PAM">
                     <div class="project-image" aria-hidden="true">
-                        <img src="images/bastion.svg" alt="Bastion informatique et coffre-fort">
+                        <img src="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405942/Apache_Guacamole_logo_srzxvh.png" alt="Bastion informatique et coffre-fort">
                     </div>
                     <div class="project-content">
                         <h3>
@@ -393,7 +399,8 @@
                     <span class="click-hint">Cliquez pour plus de détails</span>
                 </div>
 
-                <div id="projet-resa-salle" class="project-card reveal delay-6" data-project="true" data-title="Automatisation de la réservation de salle"
+                <div id="projet-resa-salle" class="project-card reveal delay-6" data-project="true"
+    data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405942/microsoft_power_automate_logo_ehcgwm.png" data-image-caption="Microsoft Power Automate — flux de réservation de salle" data-title="Automatisation de la réservation de salle"
                     data-status="Terminé" data-year="2026"
                     data-module="Alternance BTS SIO 2ème année – Hall 32 · Bloc 3 (D1, D2, D3)"
                     data-description="Création d'un flux Power Automate et d'une application web pour automatiser la réservation de salle, avec planning, cahier des charges et tutoriels. Choix final : application web."
@@ -409,7 +416,7 @@
     data-contributions="Montée en compétences sur Power Automate|Travail en mode projet"
                     data-tech="Power Automate,Application web,Automatisation">
                     <div class="project-image" aria-hidden="true">
-                        <img src="images/resa-salle.svg" alt="Flux Power Automate et application web">
+                        <img src="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405942/microsoft_power_automate_logo_ehcgwm.png" alt="Flux Power Automate et application web">
                     </div>
                     <div class="project-content">
                         <h3>
@@ -421,7 +428,8 @@
                     <span class="click-hint">Cliquez pour plus de détails</span>
                 </div>
 
-                <div id="projet-zabbix" class="project-card reveal delay-7" data-project="true" data-title="Supervision Zabbix"
+                <div id="projet-zabbix" class="project-card reveal delay-7" data-project="true"
+    data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405839/zabbix_dgqcqe.svg" data-image-caption="Zabbix — outil de supervision" data-title="Supervision Zabbix"
                     data-status="En cours" data-year="2026"
                     data-module="Alternance BTS SIO 2ème année – Hall 32 · Bloc 2 (D2)"
                     data-description="Mise en place de l'outil de supervision Zabbix. Test avec un PC puis déploiement de différents modèles d'agent."
@@ -432,7 +440,7 @@
     data-hours="~5h"
                     data-tech="Zabbix,Supervision,Agents">
                     <div class="project-image" aria-hidden="true">
-                        <img src="images/zabbix.svg" alt="Supervision Zabbix et agents">
+                        <img src="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405839/zabbix_dgqcqe.svg" alt="Supervision Zabbix et agents">
                     </div>
                     <div class="project-content">
                         <h3>
@@ -479,10 +487,7 @@
                     data-docs-out="CV professionnel finalisé|Mail de motivation rédigé|Diaporama de présentation"
                     data-opinion="Projet essentiel pour ma future carrière. La rédaction du CV m'a forcé à prendre du recul sur mon parcours et à identifier mes points forts. La préparation à l'entretien est particulièrement utile pour les futurs stages."
                     data-difficulties="Se démarquer dans un domaine concurrentiel|Synthétiser mon parcours en une page de CV|Adapter le ton selon le destinataire du mail"
-                    data-contributions="CV professionnel opérationnel|Techniques de recherche d'emploi dans l'IT|Capacité à présenter son projet professionnel à l'oral|Communication professionnelle écrite"
-                   
-                data-image="images/metiers.svg"
-                data-image-caption="CV, lettre de motivation et préparation à l'entretien" data-tech="Recherche,CV,Mail motivé,Entretien,Diaporama">
+                    data-contributions="CV professionnel opérationnel|Techniques de recherche d'emploi dans l'IT|Capacité à présenter son projet professionnel à l'oral|Communication professionnelle écrite" data-tech="Recherche,CV,Mail motivé,Entretien,Diaporama">
                     <div class="project-status">
                         <span class="status-badge completed"><svg class="icon-svg"
                                 style="width:14px;height:14px;margin-right:.3rem;" xmlns="http://www.w3.org/2000/svg"
@@ -516,7 +521,7 @@
                 </article>
 
                 <!-- Projet : Site web vitrine (02 — 09/2025) -->
-                <article id="projet-site-web" class="school-project-card reveal delay-2" data-project="true"
+                <article id="projet-site-web" class="school-project-card reveal delay-2" data-project="true" data-image2="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTUwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTI0LjE0IDI2LjE4KSBzY2FsZSgyLjk4ODMpIj48cGF0aCBmaWxsPSIjMTgxNzE3IiBkPSJNMTIgLjI5N2MtNi42MyAwLTEyIDUuMzczLTEyIDEyIDAgNS4zMDMgMy40MzggOS44IDguMjA1IDExLjM4NS42LjExMy44Mi0uMjU4LjgyLS41NzcgMC0uMjg1LS4wMS0xLjA0LS4wMTUtMi4wNC0zLjMzOC43MjQtNC4wNDItMS42MS00LjA0Mi0xLjYxQzQuNDIyIDE4LjA3IDMuNjMzIDE3LjcgMy42MzMgMTcuN2MtMS4wODctLjc0NC4wODQtLjcyOS4wODQtLjcyOSAxLjIwNS4wODQgMS44MzggMS4yMzYgMS44MzggMS4yMzYgMS4wNyAxLjgzNSAyLjgwOSAxLjMwNSAzLjQ5NS45OTguMTA4LS43NzYuNDE3LTEuMzA1Ljc2LTEuNjA1LTIuNjY1LS4zLTUuNDY2LTEuMzMyLTUuNDY2LTUuOTMgMC0xLjMxLjQ2NS0yLjM4IDEuMjM1LTMuMjItLjEzNS0uMzAzLS41NC0xLjUyMy4xMDUtMy4xNzYgMCAwIDEuMDA1LS4zMjIgMy4zIDEuMjMuOTYtLjI2NyAxLjk4LS4zOTkgMy0uNDA1IDEuMDIuMDA2IDIuMDQuMTM4IDMgLjQwNSAyLjI4LTEuNTUyIDMuMjg1LTEuMjMgMy4yODUtMS4yMy42NDUgMS42NTMuMjQgMi44NzMuMTIgMy4xNzYuNzY1Ljg0IDEuMjMgMS45MSAxLjIzIDMuMjIgMCA0LjYxLTIuODA1IDUuNjI1LTUuNDc1IDUuOTIuNDIuMzYuODEgMS4wOTYuODEgMi4yMiAwIDEuNjA2LS4wMTUgMi44OTYtLjAxNSAzLjI4NiAwIC4zMTUuMjEuNjkuODI1LjU3QzIwLjU2NSAyMi4wOTIgMjQgMTcuNTkyIDI0IDEyLjI5N2MwLTYuNjI3LTUuMzczLTEyLTEyLTEyIi8+PC9nPjx0ZXh0IHg9IjE2MC4wIiB5PSIxMjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSxIZWx2ZXRpY2EsQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+R2l0SHViPC90ZXh0Pjwvc3ZnPg=="
                     data-title="Création d'un site web vitrine" data-status="Terminé" data-year="Du 09/2025 au 01/2026"
                     data-hours="~30h" data-resources="VS Code|Google Fonts|Cloudinary|GitHub Pages|ChatGPT (aide CSS)"
                     data-module="Bloc 3 – Cybersécurité &amp; développement"
@@ -531,7 +536,7 @@
                     data-difficulties="Gestion du responsive design pour tous les écrans|Optimisation des performances (images, animations)|Mise en place du système de thème dark/light persistant"
                     data-contributions="Compréhension de HTML/CSS|Notions d'accessibilité et de SEO|Capacité à concevoir un site web multi-pages et moderne avec l'IA"
                     data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1775388743/antigravity-color_wvg0oj.png"
-                    data-image-caption="Aide de l'IA Antigravity pour le développement de la structure et du code"
+                    data-image-caption="Antigravity (aide au code) et GitHub (hébergement avec GitHub Pages)"
                     data-tech="HTML,CSS,Claude IA, Synthèse de documents, Développement de projet, Gestion d'un site web">
                     <div class="project-status">
                         <span class="status-badge completed"><svg class="icon-svg"
@@ -579,10 +584,7 @@
                     data-docs-out="Proposition technique rédigée|Devis détaillé|Support de présentation"
                     data-opinion="Exercice formateur qui m'a appris à raisonner en termes de coût/performance et à argumenter mes choix techniques face à un client. La partie devis a été particulièrement instructive."
                     data-difficulties="Trouver le meilleur rapport qualité/prix dans les contraintes budgétaires|Justifier les choix techniques de manière professionnelle"
-                    data-contributions="Capacité à répondre à un appel d'offres|Maîtrise des outils de devis|Argumentation technique|Communication professionnelle"
-                   
-                data-image="images/appel-offres.svg"
-                data-image-caption="Réponse à l'appel d'offres : choix des postes et devis" data-tech="Recherche,Devis,Proposition technique">
+                    data-contributions="Capacité à répondre à un appel d'offres|Maîtrise des outils de devis|Argumentation technique|Communication professionnelle" data-tech="Recherche,Devis,Proposition technique">
                     <div class="project-status">
                         <span class="status-badge completed"><svg class="icon-svg"
                                 style="width:14px;height:14px;margin-right:.3rem;" xmlns="http://www.w3.org/2000/svg"
@@ -629,10 +631,7 @@
                     data-docs-out="Schéma de câblage|Proposition technique|Devis détaillé"
                     data-opinion="Projet très concret qui m'a confronté aux réalités d'un chantier réseau. La partie dimensionnement et le respect des normes ont été les aspects les plus enrichissants."
                     data-difficulties="Respecter les normes de câblage structuré|Dimensionner correctement la baie de brassage|Optimiser les chemins de câbles"
-                    data-contributions="Connaissance des normes de câblage|Dimensionnement d'infrastructure réseau|Capacité à réaliser des plans techniques"
-                   
-                data-image="images/cablage.svg"
-                data-image-caption="Baie de brassage et câblage structuré RJ45" data-tech="Recherche,Devis,Proposition technique">
+                    data-contributions="Connaissance des normes de câblage|Dimensionnement d'infrastructure réseau|Capacité à réaliser des plans techniques" data-tech="Recherche,Devis,Proposition technique">
                     <div class="project-status">
                         <span class="status-badge completed"><svg class="icon-svg"
                                 style="width:14px;height:14px;margin-right:.3rem;" xmlns="http://www.w3.org/2000/svg"
@@ -679,8 +678,8 @@
                     data-opinion="Projet très formateur sur l'administration Windows. La rédaction du tutoriel m'a obligé à approfondir mes connaissances pour pouvoir les expliquer clairement. C'est en expliquant qu'on apprend vraiment."
                     data-difficulties="Comprendre les différences entre permissions NTFS et autorisations de partage|Gérer les héritages de permissions complexes|Rédiger une documentation claire et utilisable"
                     data-contributions="Maîtrise de l'administration Windows 10|Compréhension des permissions NTFS et des partages|Capacité à rédiger de la documentation technique|Expérience du travail en binôme"
-                    data-image="images/windows-p2p.svg"
-                    data-image-caption="Windows 10 — au cœur du TP de gestion de droits et partage"
+                    data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1775388654/windows_ql22kl.png"
+                    data-image-caption="Windows 10 — partage de fichiers en réseau poste à poste"
                     data-tech="Windows 10,Réseau P2P,NTFS,Partage">
                     <div class="project-status">
                         <span class="status-badge completed"><svg class="icon-svg"
@@ -765,7 +764,7 @@
                 </article>
 
                 <!-- Projet : Brocker'Info (08 — 17/03/2026) -->
-                <article id="projet-brocker" class="school-project-card reveal delay-8" data-project="true"
+                <article id="projet-brocker" class="school-project-card reveal delay-8" data-project="true" data-image2="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTUwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTMuNjAgLTQuNDApIHNjYWxlKDUuNTMzNikiPjxwYXRoIGZpbGw9IiMxQkEwRDciIGQ9Ik0xNi4zMzEgMTguMTcxVjE3LjA2bC0uMDIyLjAxYy0uMjUuMTIxLS41MjIuMTktLjgwMS4yMDNhMS4xODYgMS4xODYgMCAwMS0uODA2LS4yMzcgMS4wMzggMS4wMzggMCAwMS0uMzUyLS40OTggMS4yMSAxLjIxIDAgMDEtLjAyMy0uNjY3Yy4wNTItLjIyNS4xNzgtLjQyNi4zNTctLjU2OS4xNi0uMTM0LjM1NS0uMjE4LjU2Mi0uMjQyYTEuODUgMS44NSAwIDAxMS4wNjEuMTk4bC4wMjQuMDEzdi0xLjExN2wtLjA1MS0uMDE0YTIuODYyIDIuODYyIDAgMDAtMS4wMTEtLjEzMiAyLjM0IDIuMzQgMCAwMC0uOTAzLjIwNmMtLjI4Ny4xMzItLjU0LjMyNy0uNzM5LjU3MWEyLjIyMSAyLjIyMSAwIDAwLS4wNCAyLjcwNWMuMjk1LjM3OC43MDkuNjQ1IDEuMTc1Ljc1Ni40OTEuMTIgMS4wMDYuMTAyIDEuNDg3LS4wNTJsLjA4Mi0uMDIzTTUuMzM2IDE4LjE3MVYxNy4wNmwtLjAyMi4wMWMtLjI1LjEyMS0uNTIyLjE5LS44MDEuMjAzYTEuMTgzIDEuMTgzIDAgMDEtLjgwNi0uMjM3IDEuMDMgMS4wMyAwIDAxLS4zNTEtLjQ5OCAxLjIwMiAxLjIwMiAwIDAxLS4wMjQtLjY2N2MuMDUyLS4yMjUuMTc3LS40MjYuMzU3LS41NjkuMTYtLjEzNC4zNTUtLjIxOC41NjItLjI0MmExLjg1IDEuODUgMCAwMTEuMDYxLjE5OGwuMDI0LjAxM3YtMS4xMTdsLS4wNTEtLjAxNGEyLjg2MiAyLjg2MiAwIDAwLTEuMDExLS4xMzIgMi4zNDQgMi4zNDQgMCAwMC0uOTAzLjIwNiAyLjA4IDIuMDggMCAwMC0uNzQuNTcxIDIuMjI0IDIuMjI0IDAgMDAtLjA0MSAyLjcwNSAyLjExIDIuMTEgMCAwMDEuMTc2Ljc1NmMuNDkxLjEyIDEuMDA1LjEwMiAxLjQ4Ny0uMDUybC4wODMtLjAyM005LjI2IDE3LjI0OWwtLjAwNC45NTcuMDcuMDEyYy4yMi4wNDEuNDQxLjA2OS42NjQuMDg1LjE5NS4wMTkuMzkxLjAyMi41ODcuMDEyLjE4Ny0uMDE0LjM3Mi0uMDQ5LjU1MS0uMTA0LjIxLS4wNi40MDUtLjE2My41NzEtLjMwNWExLjE2IDEuMTYgMCAwMC4zMzMtLjQ3OCAxLjMxIDEuMzEgMCAwMC0uMDA3LS45NiAxLjA2OCAxLjA2OCAwIDAwLS4yOTgtLjQxNCAxLjI2MSAxLjI2MSAwIDAwLS40MzgtLjI1NWwtLjcyMi0uMjY4YS4zODguMzg4IDAgMDEtLjE5Ny0uMTg4LjI0NS4yNDUgMCAwMS4wMDgtLjIxOS4zODIuMzgyIDAgMDEuMTU0LS4xNDIuNzk4Ljc5OCAwIDAxLjI1Ny0uMDc0Yy4xNTMtLjAyMi4zMDgtLjAyMS40Ni4wMDUuMTguMDIuMzU4LjA1MS41MzMuMDk2bC4wMzguMDA4di0uODgzbC0uMDY5LS4wMTVhNC43NDkgNC43NDkgMCAwMC0uNTQzLS4wOTcgMi44NDQgMi44NDQgMCAwMC0uNzE0LS4wMDNjLS4zLjAyNy0uNTg1LjE0My0uODIxLjMzLS4xNi4xMjYtLjI4MS4yOTMtLjM1MS40ODQtLjEwNC4yOS0uMTA1LjYwOCAwIC44OTkuMDU0LjE0NS4xNC4yNzQuMjUyLjM4MS4wOTcuMDkzLjIwNy4xNzMuMzI3LjIzNi4xNTcuMDg0LjMyNC4xNDkuNDk3LjE5NS4wNTcuMDE3LjExNC4wMzUuMTcuMDU0bC4wODUuMDMxLjAyNC4wMWMuMDg0LjAzLjE2Mi4wNzguMjI2LjE0LjA0NS4wNDIuMDguMDk0LjEwMS4xNTFhLjMyNS4zMjUgMCAwMS4wMDEuMTYxLjMzOS4zMzkgMCAwMS0uMTY2LjE5OC44NTYuODU2IDAgMDEtLjI3NS4wODYgMi4wMzIgMi4wMzIgMCAwMS0uNDI3LjAyMSA1LjIwOCA1LjIwOCAwIDAxLS41NTctLjA3NCA5LjE5NSA5LjE5NSAwIDAxLS4yODctLjA2N2wtLjAzMy0uMDA2em0tMi40NzUuOTk1aDEuMDV2LTQuMTY3aC0xLjA1djQuMTY3em0xMi4xNjItMi45MzZhMS4wOTUgMS4wOTUgMCAwMTEuNTQxLjE1OCAxLjA5NCAxLjA5NCAwIDAxLS4xNTcgMS41NDFsLS4wMTcuMDE0YTEuMDk2IDEuMDk2IDAgMDEtMS4zNjctMS43MTNtLTEuNTI1Ljg1NGEyLjE5MyAyLjE5MyAwIDAwMi42NjYgMi4xMDcgMi4xMzkgMi4xMzkgMCAwMC43MDEtMy45MzcgMi4yMDcgMi4yMDcgMCAwMC0zLjM2NyAxLjgzTTIyLjk2MSAxMC43MjhhLjUyLjUyIDAgMDAxLjAzOSAwVjkuNTczYS41Mi41MiAwIDAwLTEuMDM5IDB2MS4xNTVNMjAuMTE3IDEwLjcyOGEuNTIyLjUyMiAwIDAwMS4wNDEgMFY4LjEzOWEuNTIxLjUyMSAwIDAwLTEuMDQgMHYyLjU4OU0xNy4yMzEgMTEuNzcxYS41MjEuNTIxIDAgMDAxLjAzOSAwVjYuMTdhLjUyLjUyIDAgMDAtMS4wMzkgMHY1LjYwMU0xNC4zOTMgMTAuNzI4YS41MjEuNTIxIDAgMDAxLjA0IDBWOC4xMzlhLjUyLjUyIDAgMDAtMS4wMzkgMHYyLjU4OU0xMS40OTQgMTAuNzI4YS41MjIuNTIyIDAgMDAxLjAzOSAwVjkuNTczYS41Mi41MiAwIDAwLTEuMDM5IDB2MS4xNTVNOC42MjQgMTAuNzI4YS41Mi41MiAwIDAwMS4wMzkgMFY4LjEzOWEuNTIuNTIgMCAwMC0xLjAzOSAwdjIuNTg5TTUuNzM3IDExLjc3MWEuNTIuNTIgMCAwMDEuMDM5IDBWNi4xN2EuNTIuNTIgMCAwMC0xLjAzOSAwdjUuNjAxTTIuODc2IDEwLjcyOGEuNTIyLjUyMiAwIDAwMS4wNCAwVjguMTM5YS41Mi41MiAwIDAwLTEuMDM5IDB2Mi41ODlNMCAxMC43MjhhLjUyMS41MjEgMCAwMDEuMDM5IDBWOS41NzNhLjUyLjUyIDAgMDAtMS4wMzkgMHYxLjE1NSIvPjwvZz48dGV4dCB4PSIxNjAuMCIgeT0iMTI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPkNpc2NvPC90ZXh0Pjwvc3ZnPg=="
                     data-title="Refonte réseau Brocker'Info — Commutation &amp; Routage" data-status="Terminé"
                     data-year="Du 17/03/2026 au 02/04/2026" data-hours="~18h"
                     data-resources="Packet Tracer|Cisco Catalyst 2950|Cisco Routeur 1841|Documentation VTP/TFTP|IT Partner"
@@ -781,7 +780,7 @@
                     data-difficulties="Sauvegarde TFTP depuis les équipements réels| Gestion du temps|Rédaction propre des tutoriels"
                     data-contributions="Maîtrise de la configuration des équipements Cisco|Compréhension des protocoles VTP et TFTP|Simulation avancée sur Packet Tracer|Transfert de compétences via un tutoriel|[BONUS] Compréhension du NAT et de la translation d'adresses"
                     data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1773917100/itpartners_lrtkp3.png"
-                    data-image-caption="IT Partner — prestataire informatique mandant pour ce projet"
+                    data-image-caption="IT Partner (mandant) et Cisco (équipements de la refonte)"
                     data-bonus="NAT (Network Address Translation) — Partie bonus réalisée en complément de la refonte réseau (VLANs, VTP, TFTP), une configuration NAT a été mise en place sur le routeur Cisco 1841 pour permettre aux machines des différents VLANs d'accéder à Internet via une seule adresse IP publique."
                     data-tech="Cisco,Commutation,Routage,VTP,TFTP,NAT">
                     <div class="project-status">
@@ -833,8 +832,8 @@
                     data-difficulties="Compatibilité de Nextcloud avec Nginx et PHP 8.1 (choix final apache)|Délai très court"
                     data-contributions="Utilisation de Fedora|Installation d'un logiciel de travail collaboratif"
                    
-                data-image="images/collaboratif.svg"
-                data-image-caption="Nextcloud et annuaire LDAP sous Fedora" data-tech="Recherche de solutions,Installation de Nextcloud,Rédaction de tutoriel,Liaison LDAP">
+                data-image="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTUwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODMuMjkgLTE0LjcxKSBzY2FsZSg2LjM5MjcpIj48cGF0aCBmaWxsPSIjMDA4MkM5IiBkPSJNMTIuMDE4IDYuNTM3Yy0yLjUgMC00LjYgMS43MTItNS4yNDEgNC4wMTUtLjU2LTEuMjMyLTEuNzkzLTIuMTA1LTMuMjI1LTIuMTA1QTMuNTY5IDMuNTY5IDAgMCAwIDAgMTJhMy41NjkgMy41NjkgMCAwIDAgMy41NTIgMy41NTNjMS40MzIgMCAyLjY2NC0uODc0IDMuMjI0LTIuMTA2LjY0MSAyLjMwNCAyLjc0MiA0LjAxNiA1LjI0MiA0LjAxNiAyLjQ4NyAwIDQuNTc2LTEuNjkzIDUuMjMxLTMuOTc3LjU2OSAxLjIxIDEuNzgzIDIuMDY3IDMuMTk4IDIuMDY3QTMuNTY4IDMuNTY4IDAgMCAwIDI0IDEyYTMuNTY5IDMuNTY5IDAgMCAwLTMuNTUzLTMuNTUzYy0xLjQxNiAwLTIuNjMuODU4LTMuMTk5IDIuMDY3LS42NTQtMi4yODQtMi43NDMtMy45NzgtNS4yMy0zLjk3N3ptMCAyLjA4NWMxLjg3OCAwIDMuMzc4IDEuNSAzLjM3OCAzLjM3OCAwIDEuODc4LTEuNSAzLjM3OC0zLjM3OCAzLjM3OEEzLjM2MiAzLjM2MiAwIDAgMSA4LjY0MSAxMmMwLTEuODc4IDEuNS0zLjM3OCAzLjM3Ny0zLjM3OHptLTguNDY2IDEuOTFjLjgyMiAwIDEuNDY3LjY0NSAxLjQ2NyAxLjQ2OHMtLjY0NCAxLjQ2Ny0xLjQ2NyAxLjQ2OEExLjQ1MiAxLjQ1MiAwIDAgMSAyLjA4NSAxMmMwLS44MjMuNjQ0LTEuNDY3IDEuNDY3LTEuNDY3em0xNi44OTUgMGMuODIzIDAgMS40NjguNjQ1IDEuNDY4IDEuNDY4cy0uNjQ1IDEuNDY4LTEuNDY4IDEuNDY4QTEuNDUyIDEuNDUyIDAgMCAxIDE4Ljk4IDEyYzAtLjgyMy42NDQtMS40NjcgMS40NjctMS40Njd6Ii8+PC9nPjx0ZXh0IHg9IjE2MC4wIiB5PSIxMjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSxIZWx2ZXRpY2EsQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+TmV4dGNsb3VkPC90ZXh0Pjwvc3ZnPg=="
+                data-image-caption="Nextcloud — solution de travail collaboratif mise en place" data-tech="Recherche de solutions,Installation de Nextcloud,Rédaction de tutoriel,Liaison LDAP">
                     <div class="project-status">
                         <span class="status-badge completed"><svg class="icon-svg"
                                 style="width:14px;height:14px;margin-right:.3rem;" xmlns="http://www.w3.org/2000/svg"
@@ -885,8 +884,8 @@
                     data-difficulties="Aucune"
                     data-contributions="Approche plus en détail"
                    
-                data-image="images/windows-server.svg"
-                data-image-caption="Deux serveurs Windows Server 2025 : AD, DNS, DHCP redondant et DFS" data-tech="Windows Server 2025,Active Directory,DNS,DHCP redondant,DFS,Windows 11">
+                data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1775388654/windows_ql22kl.png"
+                data-image-caption="Windows Server — administration d'un domaine" data-tech="Windows Server 2025,Active Directory,DNS,DHCP redondant,DFS,Windows 11">
                     <div class="project-status">
                         <span class="status-badge completed"><svg class="icon-svg"
                                 style="width:14px;height:14px;margin-right:.3rem;" xmlns="http://www.w3.org/2000/svg"
@@ -918,6 +917,175 @@
                             <path
                                 d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
                         </svg>~16 h</span>
+                    <span class="click-hint">Cliquez pour plus de détails</span>
+                </article>
+
+                <article id="projet-glpi" class="school-project-card reveal delay-11" data-project="true"
+    data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1789108839/GLPI_Logo-color_qnlazj.png" data-image-caption="GLPI — gestion de parc et ticketing"
+                    data-title="GLPI (contexte HSH)" data-status="Terminé"
+                    data-year="Du 02/10/2026 au 13/11/2026" data-hours="~24h"
+                    data-resources="Fedora 44|GLPI|Agents GLPI|Annuaire LDAP|Postes Linux, Windows Server et Windows 11"
+                    data-module="Semestre 3 – GLPI (contexte HSH)"
+                    data-description="Installation et configuration de GLPI sur un serveur Linux Fedora 44, installation des agents sur des postes Linux et Windows Server et Windows 11, organisation de l'inventaire (gestion de tags), authentification via LDAP, tests d'utilisation et gestion du ticketing."
+                    data-context="Mise en place d'un outil de gestion de parc et de ticketing pour l'infrastructure de HSH-Nantes. Mon rôle : installer et configurer GLPI, déployer les agents d'inventaire, relier l'authentification à l'annuaire LDAP et tester la gestion des tickets."
+                    data-client="HSH-Nantes"
+                    data-needs="Centraliser l'inventaire du parc informatique|Remonter automatiquement l'inventaire grâce à des agents (Linux, Windows Server, Windows 11)|Organiser l'inventaire avec des tags|Authentifier les utilisateurs via l'annuaire LDAP|Gérer les incidents avec un système de ticketing"
+                    data-docs-in="Cahier des charges"
+                    data-tasks="Installation et configuration de GLPI sur Fedora 44|Installation des agents sur les postes Linux, Windows Server et Windows 11|Organisation de l'inventaire (gestion de tags)|Configuration de l'authentification LDAP|Tests d'utilisation|Gestion et tests du ticketing"
+                    data-docs-out="Serveur GLPI opérationnel|Inventaire du parc remonté par les agents|Authentification LDAP fonctionnelle|Documentation d'installation et de configuration"
+                    data-opinion="Projet très concret : GLPI regroupe inventaire et gestion des incidents au même endroit, comme dans une vraie DSI."
+                    data-difficulties="Déploiement des agents sur des systèmes différents (Linux, Windows Server, Windows 11)|Délai à respecter"
+                    data-contributions="Installation et configuration de GLPI|Inventaire automatisé par agents|Intégration d'un annuaire LDAP|Gestion d'incidents avec un outil de ticketing"
+                    data-tech="GLPI,Fedora 44,Agents GLPI,LDAP,Ticketing">
+                    <div class="project-status">
+                        <span class="status-badge completed"><svg class="icon-svg" style="width:14px;height:14px;margin-right:.3rem;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" /></svg>Terminé</span>
+                        <span class="project-year">2026</span>
+                    </div>
+                    <div class="project-icon-large">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="12" rx="1.5" fill="currentColor" opacity="0.08" /><rect x="3" y="4" width="18" height="12" rx="1.5" /><line x1="8" y1="20" x2="16" y2="20" /><line x1="12" y1="16" x2="12" y2="20" /><path d="M7 9h10M7 12h6" stroke-opacity="0.5" />
+                        </svg>
+                    </div>
+                    <h3>GLPI (contexte HSH)</h3>
+                    <p>Installation et configuration de GLPI sur un serveur Linux Fedora 44, installation des agents sur des postes Linux et Windows Server et Windows 11, organisation de l'inventaire (gestion de tags), authentification via LDAP, tests d'utilisation et gestion du ticketing.</p>
+                    <div class="project-tech"><span>GLPI</span><span>Fedora 44</span><span>Agents GLPI</span><span>LDAP</span><span>Ticketing</span></div>
+                    <span class="card-hours-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="12" height="12"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" /></svg>~24h</span>
+                    <span class="click-hint">Cliquez pour plus de détails</span>
+                </article>
+
+                <article id="projet-exchange" class="school-project-card reveal delay-12" data-project="true"
+                    data-title="Messagerie Exchange (contexte HSH)" data-status="Terminé"
+                    data-year="Du 06/10/2026 au 10/11/2026" data-hours="~24h"
+                    data-resources="Windows Server|Microsoft Exchange|DMZ|Serveurs Exchange des autres agences"
+                    data-module="Semestre 3 – Messagerie Exchange (contexte HSH)"
+                    data-description="Recherche du type de mise en place possible pour Exchange, mise en place du service de messagerie Exchange dans la DMZ. Tests d'envoi/réception pour un serveur Exchange local. Configuration et tests d'envoi/réception avec les serveurs Exchange des autres agences."
+                    data-context="Mise en place d'un service de messagerie pour HSH-Nantes. Mon rôle : étudier les types de déploiement possibles, installer Exchange dans la DMZ, puis valider les échanges de courriels en local et avec les serveurs des autres agences."
+                    data-client="HSH-Nantes"
+                    data-needs="Choisir le type de mise en place d'Exchange adapté|Installer le service de messagerie dans la DMZ|Assurer l'envoi et la réception de courriels en local|Échanger des courriels avec les serveurs Exchange des autres agences"
+                    data-docs-in="Cahier des charges"
+                    data-tasks="Recherche du type de mise en place possible pour Exchange|Mise en place du service de messagerie dans la DMZ|Tests d'envoi/réception sur un serveur Exchange local|Configuration pour les échanges avec les autres agences|Tests d'envoi/réception avec les serveurs des autres agences"
+                    data-docs-out="Serveur Exchange opérationnel dans la DMZ|Résultats des tests d'envoi/réception|Documentation d'installation et de configuration"
+                    data-opinion="Un projet qui montre l'importance du placement en DMZ et de la coordination entre plusieurs agences pour faire fonctionner une messagerie."
+                    data-difficulties="Coordination avec les autres agences pour les tests inter-serveurs|Configuration de la messagerie dans la DMZ"
+                    data-contributions="Compréhension du fonctionnement d'Exchange|Mise en place d'un service exposé en DMZ|Tests de flux de messagerie entre sites"
+                    data-tech="Exchange,DMZ,Messagerie,Tests inter-agences">
+                    <div class="project-status">
+                        <span class="status-badge completed"><svg class="icon-svg" style="width:14px;height:14px;margin-right:.3rem;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" /></svg>Terminé</span>
+                        <span class="project-year">2026</span>
+                    </div>
+                    <div class="project-icon-large">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="5" width="18" height="14" rx="2" fill="currentColor" opacity="0.08" /><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" />
+                        </svg>
+                    </div>
+                    <h3>Messagerie Exchange (contexte HSH)</h3>
+                    <p>Recherche du type de mise en place possible pour Exchange, mise en place du service de messagerie Exchange dans la DMZ. Tests d'envoi/réception pour un serveur Exchange local. Configuration et tests d'envoi/réception avec les serveurs Exchange des autres agences.</p>
+                    <div class="project-tech"><span>Exchange</span><span>DMZ</span><span>Messagerie</span><span>Tests inter-agences</span></div>
+                    <span class="card-hours-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="12" height="12"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" /></svg>~24h</span>
+                    <span class="click-hint">Cliquez pour plus de détails</span>
+                </article>
+
+                <article id="projet-nagios-s3" class="school-project-card reveal delay-13" data-project="true"
+    data-image="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTUwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTI1LjAwIDI3LjAwKSBzY2FsZSgyLjkxNjcpIj48cGF0aCBmaWxsPSIjNTFBMkRBIiBkPSJNMTIuMDAxIDBDNS4zNzYgMCAuMDA4IDUuMzY5LjAwNCAxMS45OTJILjAwMnY5LjI4N2guMDAyQTIuNzI2IDIuNzI2IDAgMCAwIDIuNzMgMjRoOS4yNzVjNi42MjYtLjAwNCAxMS45OTMtNS4zNzIgMTEuOTkzLTExLjk5N0MyMy45OTggNS4zNzUgMTguNjI4IDAgMTIgMHptMi40MzEgNC45NGMyLjAxNSAwIDMuOTE3IDEuNTQzIDMuOTE3IDMuNjcxIDAgLjE5Ny4wMDEuMzk1LS4wMy42MTlhMS4wMDIgMS4wMDIgMCAwIDEtMS4xMzcuODkzIDEuMDAyIDEuMDAyIDAgMCAxLS44NDItMS4xNzUgMi42MSAyLjYxIDAgMCAwIC4wMTMtLjMzN2MwLTEuMjA3LS45ODctMS42NzItMS45Mi0xLjY3Mi0uOTM0IDAtMS43NzUuNzg0LTEuNzc3IDEuNjcyLjAxNiAxLjAyNyAwIDIuMDQ2IDAgMy4wN2wxLjczMi0uMDEyYzEuMzUyLS4wMjggMS4zNjggMi4wMDkuMDE2IDEuOTk4bC0xLjc0OC4wMTNjLS4wMDQuODI2LjAwNi42NzcuMDAyIDEuMDkzIDAgMCAuMDE1IDEuMDEtLjAxNiAxLjc3Ni0uMjA5IDIuMjUtMi4xMjQgNC4wNDYtNC40MjQgNC4wNDYtMi40MzggMC00LjQ0OC0xLjk5My00LjQ0OC00LjQzNy4wNzMtMi41MTUgMi4wNzgtNC40OTIgNC42MDMtNC40NjlsMS40MDktLjAxdjEuOTk2bC0xLjQwOS4wMTNoLS4wMDdjLTEuMzg4LjA0LTIuNTc3Ljk4NC0yLjYgMi40N2EyLjQzOCAyLjQzOCAwIDAgMCAyLjQ1MiAyLjQzOWMxLjM1NiAwIDIuNDQxLS45ODcgMi40NDEtMi40MzdsLS4wMDEtNy41NTdjMC0uMTQuMDA1LS4yNTIuMDItLjQwNy4yMy0xLjg0OCAxLjg4My0zLjI1NiAzLjc1NC0zLjI1NnoiLz48L2c+PHRleHQgeD0iMTYwLjAiIHk9IjEyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLEhlbHZldGljYSxBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij5GZWRvcmE8L3RleHQ+PC9zdmc+" data-image-caption="Fedora — système du serveur Nagios"
+                    data-title="Supervision Nagios (contexte HSH)" data-status="Terminé"
+                    data-year="Du 16/11/2026 au 08/12/2026" data-hours="~24h"
+                    data-resources="Fedora|Nagios|SNMP|NSClient++|nagiosgraph et NagVis|Commutateur et routeur Cisco"
+                    data-module="Semestre 3 – Supervision Nagios (contexte HSH)"
+                    data-description="Installation et configuration de Nagios sur un serveur Linux Fedora, installation des agents SNMP sur des postes Linux et Windows (agent NSClient++) pour la supervision de services et de matériel. Supervision d'un commutateur et d'un routeur Cisco. Ajout des addons nagiosgraph et nagvis. Mise en place de traps SNMP pour le commutateur et le routeur."
+                    data-context="Mise en place de la supervision de l'infrastructure de HSH-Nantes. Mon rôle : installer Nagios, superviser des postes Linux et Windows ainsi que des équipements Cisco, et ajouter la visualisation (graphiques, cartes) et les alertes par traps SNMP."
+                    data-client="HSH-Nantes"
+                    data-needs="Superviser les services et le matériel des postes Linux et Windows|Superviser un commutateur et un routeur Cisco|Visualiser l'état du réseau avec des graphiques et des cartes|Recevoir des alertes via des traps SNMP"
+                    data-docs-in="Cahier des charges"
+                    data-tasks="Installation et configuration de Nagios sur Fedora|Installation des agents SNMP sur les postes Linux|Installation de l'agent NSClient++ sur les postes Windows|Supervision d'un commutateur et d'un routeur Cisco|Ajout des addons nagiosgraph et nagvis|Mise en place de traps SNMP pour le commutateur et le routeur"
+                    data-docs-out="Serveur Nagios opérationnel|Supervision des postes et des équipements Cisco|Graphiques (nagiosgraph) et cartes (NagVis)|Documentation d'installation et de configuration"
+                    data-opinion="Nagios est complexe à configurer mais très puissant. Les addons et les traps SNMP rendent la supervision beaucoup plus lisible et réactive."
+                    data-difficulties="Syntaxe des fichiers de configuration de Nagios|Configuration des traps SNMP sur les équipements Cisco"
+                    data-contributions="Maîtrise de Nagios et de la supervision SNMP|Supervision de systèmes hétérogènes (Linux, Windows, Cisco)|Utilisation d'addons de visualisation"
+                    data-tech="Nagios,Fedora,SNMP,NSClient++,nagiosgraph,NagVis,Cisco">
+                    <div class="project-status">
+                        <span class="status-badge completed"><svg class="icon-svg" style="width:14px;height:14px;margin-right:.3rem;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" /></svg>Terminé</span>
+                        <span class="project-year">2026</span>
+                    </div>
+                    <div class="project-icon-large">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="18" rx="2" fill="currentColor" opacity="0.08" /><rect x="2" y="3" width="20" height="18" rx="2" /><polyline points="4,13 8,13 11,7 14,17 17,11 20,11" />
+                        </svg>
+                    </div>
+                    <h3>Supervision Nagios (contexte HSH)</h3>
+                    <p>Installation et configuration de Nagios sur un serveur Linux Fedora, installation des agents SNMP sur des postes Linux et Windows (agent NSClient++) pour la supervision de services et de matériel. Supervision d'un commutateur et d'un routeur Cisco. Ajout des addons nagiosgraph et nagvis. Mise en place de traps SNMP pour le commutateur et le routeur.</p>
+                    <div class="project-tech"><span>Nagios</span><span>Fedora</span><span>SNMP</span><span>NSClient++</span><span>nagiosgraph</span><span>NagVis</span><span>Cisco</span></div>
+                    <span class="card-hours-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="12" height="12"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" /></svg>~24h</span>
+                    <span class="click-hint">Cliquez pour plus de détails</span>
+                </article>
+
+                <article id="projet-vpn" class="school-project-card reveal delay-14" data-project="true"
+    data-image="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTUwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTMuNjAgLTQuNDApIHNjYWxlKDUuNTMzNikiPjxwYXRoIGZpbGw9IiMxQkEwRDciIGQ9Ik0xNi4zMzEgMTguMTcxVjE3LjA2bC0uMDIyLjAxYy0uMjUuMTIxLS41MjIuMTktLjgwMS4yMDNhMS4xODYgMS4xODYgMCAwMS0uODA2LS4yMzcgMS4wMzggMS4wMzggMCAwMS0uMzUyLS40OTggMS4yMSAxLjIxIDAgMDEtLjAyMy0uNjY3Yy4wNTItLjIyNS4xNzgtLjQyNi4zNTctLjU2OS4xNi0uMTM0LjM1NS0uMjE4LjU2Mi0uMjQyYTEuODUgMS44NSAwIDAxMS4wNjEuMTk4bC4wMjQuMDEzdi0xLjExN2wtLjA1MS0uMDE0YTIuODYyIDIuODYyIDAgMDAtMS4wMTEtLjEzMiAyLjM0IDIuMzQgMCAwMC0uOTAzLjIwNmMtLjI4Ny4xMzItLjU0LjMyNy0uNzM5LjU3MWEyLjIyMSAyLjIyMSAwIDAwLS4wNCAyLjcwNWMuMjk1LjM3OC43MDkuNjQ1IDEuMTc1Ljc1Ni40OTEuMTIgMS4wMDYuMTAyIDEuNDg3LS4wNTJsLjA4Mi0uMDIzTTUuMzM2IDE4LjE3MVYxNy4wNmwtLjAyMi4wMWMtLjI1LjEyMS0uNTIyLjE5LS44MDEuMjAzYTEuMTgzIDEuMTgzIDAgMDEtLjgwNi0uMjM3IDEuMDMgMS4wMyAwIDAxLS4zNTEtLjQ5OCAxLjIwMiAxLjIwMiAwIDAxLS4wMjQtLjY2N2MuMDUyLS4yMjUuMTc3LS40MjYuMzU3LS41NjkuMTYtLjEzNC4zNTUtLjIxOC41NjItLjI0MmExLjg1IDEuODUgMCAwMTEuMDYxLjE5OGwuMDI0LjAxM3YtMS4xMTdsLS4wNTEtLjAxNGEyLjg2MiAyLjg2MiAwIDAwLTEuMDExLS4xMzIgMi4zNDQgMi4zNDQgMCAwMC0uOTAzLjIwNiAyLjA4IDIuMDggMCAwMC0uNzQuNTcxIDIuMjI0IDIuMjI0IDAgMDAtLjA0MSAyLjcwNSAyLjExIDIuMTEgMCAwMDEuMTc2Ljc1NmMuNDkxLjEyIDEuMDA1LjEwMiAxLjQ4Ny0uMDUybC4wODMtLjAyM005LjI2IDE3LjI0OWwtLjAwNC45NTcuMDcuMDEyYy4yMi4wNDEuNDQxLjA2OS42NjQuMDg1LjE5NS4wMTkuMzkxLjAyMi41ODcuMDEyLjE4Ny0uMDE0LjM3Mi0uMDQ5LjU1MS0uMTA0LjIxLS4wNi40MDUtLjE2My41NzEtLjMwNWExLjE2IDEuMTYgMCAwMC4zMzMtLjQ3OCAxLjMxIDEuMzEgMCAwMC0uMDA3LS45NiAxLjA2OCAxLjA2OCAwIDAwLS4yOTgtLjQxNCAxLjI2MSAxLjI2MSAwIDAwLS40MzgtLjI1NWwtLjcyMi0uMjY4YS4zODguMzg4IDAgMDEtLjE5Ny0uMTg4LjI0NS4yNDUgMCAwMS4wMDgtLjIxOS4zODIuMzgyIDAgMDEuMTU0LS4xNDIuNzk4Ljc5OCAwIDAxLjI1Ny0uMDc0Yy4xNTMtLjAyMi4zMDgtLjAyMS40Ni4wMDUuMTguMDIuMzU4LjA1MS41MzMuMDk2bC4wMzguMDA4di0uODgzbC0uMDY5LS4wMTVhNC43NDkgNC43NDkgMCAwMC0uNTQzLS4wOTcgMi44NDQgMi44NDQgMCAwMC0uNzE0LS4wMDNjLS4zLjAyNy0uNTg1LjE0My0uODIxLjMzLS4xNi4xMjYtLjI4MS4yOTMtLjM1MS40ODQtLjEwNC4yOS0uMTA1LjYwOCAwIC44OTkuMDU0LjE0NS4xNC4yNzQuMjUyLjM4MS4wOTcuMDkzLjIwNy4xNzMuMzI3LjIzNi4xNTcuMDg0LjMyNC4xNDkuNDk3LjE5NS4wNTcuMDE3LjExNC4wMzUuMTcuMDU0bC4wODUuMDMxLjAyNC4wMWMuMDg0LjAzLjE2Mi4wNzguMjI2LjE0LjA0NS4wNDIuMDguMDk0LjEwMS4xNTFhLjMyNS4zMjUgMCAwMS4wMDEuMTYxLjMzOS4zMzkgMCAwMS0uMTY2LjE5OC44NTYuODU2IDAgMDEtLjI3NS4wODYgMi4wMzIgMi4wMzIgMCAwMS0uNDI3LjAyMSA1LjIwOCA1LjIwOCAwIDAxLS41NTctLjA3NCA5LjE5NSA5LjE5NSAwIDAxLS4yODctLjA2N2wtLjAzMy0uMDA2em0tMi40NzUuOTk1aDEuMDV2LTQuMTY3aC0xLjA1djQuMTY3em0xMi4xNjItMi45MzZhMS4wOTUgMS4wOTUgMCAwMTEuNTQxLjE1OCAxLjA5NCAxLjA5NCAwIDAxLS4xNTcgMS41NDFsLS4wMTcuMDE0YTEuMDk2IDEuMDk2IDAgMDEtMS4zNjctMS43MTNtLTEuNTI1Ljg1NGEyLjE5MyAyLjE5MyAwIDAwMi42NjYgMi4xMDcgMi4xMzkgMi4xMzkgMCAwMC43MDEtMy45MzcgMi4yMDcgMi4yMDcgMCAwMC0zLjM2NyAxLjgzTTIyLjk2MSAxMC43MjhhLjUyLjUyIDAgMDAxLjAzOSAwVjkuNTczYS41Mi41MiAwIDAwLTEuMDM5IDB2MS4xNTVNMjAuMTE3IDEwLjcyOGEuNTIyLjUyMiAwIDAwMS4wNDEgMFY4LjEzOWEuNTIxLjUyMSAwIDAwLTEuMDQgMHYyLjU4OU0xNy4yMzEgMTEuNzcxYS41MjEuNTIxIDAgMDAxLjAzOSAwVjYuMTdhLjUyLjUyIDAgMDAtMS4wMzkgMHY1LjYwMU0xNC4zOTMgMTAuNzI4YS41MjEuNTIxIDAgMDAxLjA0IDBWOC4xMzlhLjUyLjUyIDAgMDAtMS4wMzkgMHYyLjU4OU0xMS40OTQgMTAuNzI4YS41MjIuNTIyIDAgMDAxLjAzOSAwVjkuNTczYS41Mi41MiAwIDAwLTEuMDM5IDB2MS4xNTVNOC42MjQgMTAuNzI4YS41Mi41MiAwIDAwMS4wMzkgMFY4LjEzOWEuNTIuNTIgMCAwMC0xLjAzOSAwdjIuNTg5TTUuNzM3IDExLjc3MWEuNTIuNTIgMCAwMDEuMDM5IDBWNi4xN2EuNTIuNTIgMCAwMC0xLjAzOSAwdjUuNjAxTTIuODc2IDEwLjcyOGEuNTIyLjUyMiAwIDAwMS4wNCAwVjguMTM5YS41Mi41MiAwIDAwLTEuMDM5IDB2Mi41ODlNMCAxMC43MjhhLjUyMS41MjEgMCAwMDEuMDM5IDBWOS41NzNhLjUyLjUyIDAgMDAtMS4wMzkgMHYxLjE1NSIvPjwvZz48dGV4dCB4PSIxNjAuMCIgeT0iMTI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPkNpc2NvPC90ZXh0Pjwvc3ZnPg==" data-image-caption="Cisco — routeurs du VPN site à site"
+                    data-title="Mise en place d'un VPN (contexte HSH)" data-status="Terminé"
+                    data-year="Du 17/11/2026 au 01/12/2026" data-hours="~12h"
+                    data-resources="Packet Tracer|Routeurs Cisco|Serveur TFTP|Documentation VPN site à site"
+                    data-module="Semestre 3 – VPN site à site (contexte HSH)"
+                    data-description="Recherches sur la mise en place d'un VPN site à site, création d'une maquette sous Packet Tracer, mise en place sur des routeurs Cisco, récupération des fichiers de configuration des trois routeurs via TFTP."
+                    data-context="Interconnexion des sites de HSH par un VPN site à site. Mon rôle : étudier la solution, la valider sur une maquette Packet Tracer, la déployer sur trois routeurs Cisco et sauvegarder leurs configurations."
+                    data-client="HSH-Nantes"
+                    data-needs="Relier plusieurs sites de façon sécurisée|Valider la solution sur une maquette avant la production|Configurer le VPN sur des routeurs Cisco|Sauvegarder les configurations des routeurs"
+                    data-docs-in="Cahier des charges"
+                    data-tasks="Recherches sur le VPN site à site|Création d'une maquette sous Packet Tracer|Mise en place du VPN sur les routeurs Cisco|Récupération des fichiers de configuration des trois routeurs via TFTP"
+                    data-docs-out="Maquette Packet Tracer|Fichiers de configuration des trois routeurs|Documentation de mise en place"
+                    data-opinion="Passer par la maquette avant le matériel réel a permis de comprendre le fonctionnement du tunnel et de limiter les erreurs."
+                    data-difficulties="Paramétrage du tunnel entre les routeurs|Délai court"
+                    data-contributions="Compréhension des VPN site à site|Configuration avancée d'équipements Cisco|Sauvegarde de configurations via TFTP"
+                    data-tech="VPN site à site,Packet Tracer,Cisco,TFTP">
+                    <div class="project-status">
+                        <span class="status-badge completed"><svg class="icon-svg" style="width:14px;height:14px;margin-right:.3rem;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" /></svg>Terminé</span>
+                        <span class="project-year">2026</span>
+                    </div>
+                    <div class="project-icon-large">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="7" height="7" rx="1.5" fill="currentColor" opacity="0.1" /><rect x="2" y="3" width="7" height="7" rx="1.5" /><rect x="15" y="14" width="7" height="7" rx="1.5" fill="currentColor" opacity="0.1" /><rect x="15" y="14" width="7" height="7" rx="1.5" /><path d="M9 6.5h4a2 2 0 0 1 2 2v5.5" stroke-dasharray="2 1.5" />
+                        </svg>
+                    </div>
+                    <h3>Mise en place d'un VPN (contexte HSH)</h3>
+                    <p>Recherches sur la mise en place d'un VPN site à site, création d'une maquette sous Packet Tracer, mise en place sur des routeurs Cisco, récupération des fichiers de configuration des trois routeurs via TFTP.</p>
+                    <div class="project-tech"><span>VPN site à site</span><span>Packet Tracer</span><span>Cisco</span><span>TFTP</span></div>
+                    <span class="card-hours-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="12" height="12"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" /></svg>~12h</span>
+                    <span class="click-hint">Cliquez pour plus de détails</span>
+                </article>
+
+                <article id="projet-mfa" class="school-project-card reveal delay-15" data-project="true" data-image2="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTUwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODMuMjkgLTE0LjcxKSBzY2FsZSg2LjM5MjcpIj48cGF0aCBmaWxsPSIjMDA4MkM5IiBkPSJNMTIuMDE4IDYuNTM3Yy0yLjUgMC00LjYgMS43MTItNS4yNDEgNC4wMTUtLjU2LTEuMjMyLTEuNzkzLTIuMTA1LTMuMjI1LTIuMTA1QTMuNTY5IDMuNTY5IDAgMCAwIDAgMTJhMy41NjkgMy41NjkgMCAwIDAgMy41NTIgMy41NTNjMS40MzIgMCAyLjY2NC0uODc0IDMuMjI0LTIuMTA2LjY0MSAyLjMwNCAyLjc0MiA0LjAxNiA1LjI0MiA0LjAxNiAyLjQ4NyAwIDQuNTc2LTEuNjkzIDUuMjMxLTMuOTc3LjU2OSAxLjIxIDEuNzgzIDIuMDY3IDMuMTk4IDIuMDY3QTMuNTY4IDMuNTY4IDAgMCAwIDI0IDEyYTMuNTY5IDMuNTY5IDAgMCAwLTMuNTUzLTMuNTUzYy0xLjQxNiAwLTIuNjMuODU4LTMuMTk5IDIuMDY3LS42NTQtMi4yODQtMi43NDMtMy45NzgtNS4yMy0zLjk3N3ptMCAyLjA4NWMxLjg3OCAwIDMuMzc4IDEuNSAzLjM3OCAzLjM3OCAwIDEuODc4LTEuNSAzLjM3OC0zLjM3OCAzLjM3OEEzLjM2MiAzLjM2MiAwIDAgMSA4LjY0MSAxMmMwLTEuODc4IDEuNS0zLjM3OCAzLjM3Ny0zLjM3OHptLTguNDY2IDEuOTFjLjgyMiAwIDEuNDY3LjY0NSAxLjQ2NyAxLjQ2OHMtLjY0NCAxLjQ2Ny0xLjQ2NyAxLjQ2OEExLjQ1MiAxLjQ1MiAwIDAgMSAyLjA4NSAxMmMwLS44MjMuNjQ0LTEuNDY3IDEuNDY3LTEuNDY3em0xNi44OTUgMGMuODIzIDAgMS40NjguNjQ1IDEuNDY4IDEuNDY4cy0uNjQ1IDEuNDY4LTEuNDY4IDEuNDY4QTEuNDUyIDEuNDUyIDAgMCAxIDE4Ljk4IDEyYzAtLjgyMy42NDQtMS40NjcgMS40NjctMS40Njd6Ii8+PC9nPjx0ZXh0IHg9IjE2MC4wIiB5PSIxMjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSxIZWx2ZXRpY2EsQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzMzNDE1NSI+TmV4dGNsb3VkPC90ZXh0Pjwvc3ZnPg=="
+    data-image="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTUwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIxLjIwIDIzLjIwKSBzY2FsZSgzLjIzMzMpIj48cGF0aCBmaWxsPSIjNEQ0RDREIiBkPSJtMTguNzQyIDEuMTgyLTEyLjQ5My4wMDJDNC4xNTUgNC43ODQgMi4wNzkgOC4zOTMgMCAxMi4wMDJjMi4wNzEgMy42MTIgNC4xNjIgNy4yMTQgNi4yNTIgMTAuODE2bDEyLjQ5LS4wMDQgMy4wODktNS40MDRoMi4xNTh2LS4wMDJIMjRMMjMuOTk2IDYuNTloLTIuMTY4ek04LjMyNyA0Ljc5MmgyLjA4MWwxLjA0IDEuOC0zLjEyIDUuNDEzIDMuMTE3IDUuNDAzLTEuMDM1IDEuODFIOC4zMjdhMjA0Ny41NjYgMjA0Ny41NjYgMCAwIDAtNC4xNjgtNy4yMDRDNS41NDcgOS42MDYgNi45MzcgNy4yIDguMzI3IDQuNzkyWm02LjI0MSAwIDIuMDg2LjAwM2MxLjM5MyAyLjQwNSAyLjc4IDQuODEzIDQuMTY2IDcuMjIybC00LjE2NyA3LjJoLTIuMDhjLS4zODItLjU2Mi0xLjAzOC0xLjgwOC0xLjAzOC0xLjgwOGwzLjEyMy01LjQwNS0zLjEyNC01LjQxM3oiLz48L2c+PHRleHQgeD0iMTYwLjAiIHk9IjEyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLEhlbHZldGljYSxBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMzM0MTU1Ij5LZXljbG9hazwvdGV4dD48L3N2Zz4=" data-image-caption="Keycloak (fournisseur d'identité) et Nextcloud (application protégée)"
+                    data-title="Authentification multi-facteurs (contexte HSH)" data-status="En cours"
+                    data-year="Du 08/12/2026 au 18/12/2026" data-hours="~16h"
+                    data-resources="Keycloak|Serveur LDAP/AD de l'agence|Clients TOTP (mobile et bureau)|Nextcloud|GLPI"
+                    data-module="AP3.4 Authentification multi-facteurs (contexte HSH)"
+                    data-description="Recherches sur Keycloak et sur les logiciels clients (mobiles et de bureau) permettant de générer le code TOTP. Mise en œuvre de Keycloak fédéré avec un serveur LDAP/AD de l'agence. Mise en place des connexions Keycloak pour Nextcloud et GLPI. Création de tutoriels (installation, configuration de la synchronisation avec LDAP, paramétrage des clients, procédure d'enrôlement initial pour les utilisateurs)."
+                    data-context="Renforcement de la sécurité des connexions de HSH-Nantes par une authentification multi-facteurs. Mon rôle : mettre en place Keycloak fédéré avec l'annuaire de l'agence, l'activer sur Nextcloud et GLPI, et rédiger les tutoriels pour les administrateurs et les utilisateurs."
+                    data-client="HSH-Nantes"
+                    data-needs="Ajouter un second facteur (code TOTP) aux connexions|Fédérer Keycloak avec le serveur LDAP/AD de l'agence|Protéger les connexions à Nextcloud et GLPI|Fournir des tutoriels aux administrateurs et aux utilisateurs"
+                    data-docs-in="Cahier des charges|Services Nextcloud et GLPI mis en place précédemment"
+                    data-tasks="Recherches sur Keycloak|Recherche de logiciels clients (mobiles et de bureau) générant le code TOTP|Mise en œuvre de Keycloak fédéré avec le serveur LDAP/AD|Mise en place des connexions Keycloak pour Nextcloud et GLPI|Rédaction des tutoriels"
+                    data-docs-out="Tutoriel d'installation de Keycloak|Tutoriel de configuration de la synchronisation avec LDAP|Tutoriel de paramétrage des clients TOTP|Procédure d'enrôlement initial pour les utilisateurs"
+                    data-opinion="Projet très actuel : le MFA est devenu un standard de sécurité, et le relier à plusieurs applications montre l'intérêt d'un fournisseur d'identité centralisé."
+                    data-difficulties="Fédération de Keycloak avec l'annuaire LDAP/AD|Intégration avec Nextcloud et GLPI|Délai court"
+                    data-contributions="Compréhension de l'authentification multi-facteurs et du TOTP|Mise en place d'un fournisseur d'identité (Keycloak)|Rédaction de procédures pour les utilisateurs"
+                    data-tech="Keycloak,MFA / TOTP,LDAP / AD,Nextcloud,GLPI">
+                    <div class="project-status">
+                        <span class="status-badge in-progress">En cours</span>
+                        <span class="project-year">2026</span>
+                    </div>
+                    <div class="project-icon-large">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z" fill="currentColor" opacity="0.08" /><path d="M12 2L4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z" /><rect x="9" y="10.5" width="6" height="5" rx="1" /><path d="M10.5 10.5V9a1.5 1.5 0 0 1 3 0v1.5" />
+                        </svg>
+                    </div>
+                    <h3>Authentification multi-facteurs (contexte HSH)</h3>
+                    <p>Recherches sur Keycloak et sur les logiciels clients (mobiles et de bureau) permettant de générer le code TOTP. Mise en œuvre de Keycloak fédéré avec un serveur LDAP/AD de l'agence. Mise en place des connexions Keycloak pour Nextcloud et GLPI. Création de tutoriels (installation, configuration de la synchronisation avec LDAP, paramétrage des clients, procédure d'enrôlement initial pour les utilisateurs).</p>
+                    <div class="project-tech"><span>Keycloak</span><span>MFA / TOTP</span><span>LDAP / AD</span><span>Nextcloud</span><span>GLPI</span></div>
+                    <span class="card-hours-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="12" height="12"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" /></svg>~16h</span>
                     <span class="click-hint">Cliquez pour plus de détails</span>
                 </article>
 

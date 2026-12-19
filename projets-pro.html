@@ -99,6 +99,11 @@
                     <li class="dropdown-separator"><span>— Semestre 3 —</span></li>
                     <li><a href="projets-scolaires.html#projet-travail-collaboratif">Travail collaboratif</a></li>
                     <li><a href="projets-scolaires.html#projet-administration-windows">Administration Windows</a></li>
+                    <li><a href="projets-scolaires.html#projet-glpi">GLPI</a></li>
+                    <li><a href="projets-scolaires.html#projet-exchange">Messagerie Exchange</a></li>
+                    <li><a href="projets-scolaires.html#projet-nagios-s3">Supervision Nagios (S3)</a></li>
+                    <li><a href="projets-scolaires.html#projet-vpn">VPN site à site</a></li>
+                    <li><a href="projets-scolaires.html#projet-mfa">Authentification multi-facteurs</a></li>
                 </ul>
             </li>
             <li><a href="experiences.html">Expériences</a></li>
@@ -167,7 +172,7 @@
         <div class="projects-grid">
 
             <!-- Projet 1 : Raspberry Pi Kiosque -->
-            <div id="projet-raspberry" class="project-card reveal delay-1" data-project="true" data-title="Kiosque Raspberry Pi"
+            <div id="projet-raspberry" class="project-card reveal delay-1" data-project="true" data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1765110955/images_zyxhcs.png" data-image-caption="Raspberry Pi — kiosque d'affichage d'informations" data-title="Kiosque Raspberry Pi"
                 data-status="Terminé" data-year="2024-2025" data-hours="~30h"
                 data-resources="Raspberry Pi OS|Chromium (mode kiosque)|Scripts Shell|Documentation Raspberry Pi"
                 data-module="Stage en entreprise BAC CIEL – Hall 32"
@@ -219,7 +224,7 @@
             </div>
 
             <!-- Projet Pro 2 -->
-            <div id="projet-nagios" class="project-card reveal delay-2" data-project="true" data-title="Supervision Nagios"
+            <div id="projet-nagios" class="project-card reveal delay-2" data-project="true" data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1765110955/nagios_w4chml.png" data-image-caption="Nagios — supervision de l'infrastructure réseau" data-title="Supervision Nagios"
                 data-status="Terminé" data-year="2024-2025" data-hours="~25h"
                 data-resources="Nagios Core|Linux (Debian)|SNMP|Serveur dédié|Postfix (alertes e-mail)"
                 data-module="Stage en entreprise BAC CIEL – Hall 32"
@@ -267,7 +272,7 @@
             </div>
 
             <!-- Projet Pro 3 -->
-            <div id="projet-hyperv" class="project-card reveal delay-3" data-project="true" data-title="Hyperviseur Hyper-V"
+            <div id="projet-hyperv" class="project-card reveal delay-3" data-project="true" data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1765110955/hypetv_wbz5of.png" data-image-caption="Hyper-V — hyperviseur sous Windows Server" data-title="Hyperviseur Hyper-V"
                 data-status="Terminé" data-year="2024-2025" data-hours="~10h"
                 data-resources="Windows Server 2019|Hyper-V|vSwitch|Migration physique vers VM"
                 data-module="Stage en entreprise BAC CIEL – Hall 32"
@@ -356,7 +361,7 @@
                 data-tasks="Recherche des causes du problème de communication|Tests de connectivité (ping, tracert)|Changement d'adressage IP"
                 data-tech="VLAN,Ping,Tracert,Adressage IP,Dépannage réseau">
                 <div class="project-image" aria-hidden="true">
-                    <img src="images/automates.svg" alt="Automates, switch et serveur sur un VLAN">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRmNDZlNSIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMTYiIHk9IjE2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMSIvPjxyZWN0IHg9IjIiIHk9IjE2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMSIvPjxyZWN0IHg9IjkiIHk9IjIiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxIi8+PHBhdGggZD0iTTUgMTZ2LTNhMSAxIDAgMCAxIDEtMWgxMmExIDEgMCAwIDEgMSAxdjMiLz48cGF0aCBkPSJNMTIgMTJWOCIvPjwvc3ZnPg==" alt="Automates, switch et serveur sur un VLAN">
                 </div>
                 <div class="project-content">
                     <h3>
@@ -398,17 +403,17 @@
                 data-status="Terminé" data-year="2026" data-hours="~40h"
                 data-resources="Microsoft Intune|HoloLens 2|Shift89|Support éditeur (visio + mails)"
                 data-module="Alternance BTS SIO 2ème année – Hall 32"
-                data-description="Mise à jour des licences Shift 89 sur des casques HoloLens 2. Licence introuvable, car liée à chaque compte : nombreux échanges avec le service client, création d'un compte générique et recréation de l'arborescence qui avait disparu."
-                data-context="Lors de mon alternance au sein de Hall 32, il y a eu un problème de licence introuvable sur les casques HoloLens 2 pour l'application Shift89 : chaque licence est liée à un compte."
+                data-description="Réinstallation des casques HoloLens 2 de A à Z, paramétrage dans Intune, installation de Shift 89 et mise à jour des licences. Licence introuvable, car liée à chaque compte : nombreux échanges avec l'éditeur (visio + mails), création d'un compte générique et recréation de l'arborescence qui avait disparu. Création de tutoriels."
+                data-context="Lors de mon alternance au sein de Hall 32, une demande est arrivée à la base pour un problème de licence introuvable sur les casques HoloLens 2 pour l'application Shift 89 : chaque licence est liée à un compte."
                 data-client="Hall 32 — Professeur"
                 data-needs="Remettre l'application disponible pour les utilisateurs|Séparer les comptes utilisateurs, formateur et administrateur"
                 data-docs-in="Aucun"
-                data-tasks="Échanges avec le service client de Shift 89|Création d'un compte générique|Recréation de l'arborescence qui avait disparu|Réinstallation des casques de A à Z|Configuration de paramètres dans Intune|Installation de l'application PC et casque|Mise à jour des licences et des applicatifs|Tests avec les utilisateurs"
+                data-tasks="Échanges avec le service client de Shift 89|Création d'un compte générique|Recréation de l'arborescence qui avait disparu|Réinstallation des casques de A à Z|Configuration de paramètres dans Intune|Installation de l'application PC et casque|Attribution et mise à jour des licences et des applicatifs|Tests avec les utilisateurs"
                 data-docs-out="Documentation d'utilisation du casque et du compte|Documentation de mise à jour des licences et des applicatifs|Tutoriel utilisateur|Tutoriel d'installation"
                 data-difficulties="Manque de droits|Les utilisateurs pouvaient faire des modifications|La prise de contact avec Shift 89"
                 data-contributions="Prise en main d'une nouvelle application|Contact avec une autre entreprise"
-                data-tech="Microsoft Intune,HoloLens 2,Shift89"
-                data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1789108572/shift89_cecqrf.png">
+                data-tech="Microsoft Intune,HoloLens 2,Shift89,Gestion d'outils Microsoft"
+                data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1789108572/shift89_cecqrf.png" data-image-caption="Shift 89 — application installée sur les casques HoloLens 2">
                 <div class="project-image" aria-hidden="true">
                     <img src="https://res.cloudinary.com/dynbrtfxs/image/upload/v1789108572/shift89_cecqrf.png"
                         alt="Hololens 2 &amp; Shift 89">
@@ -434,12 +439,13 @@
                         </svg>
                         Hololens 2 &amp; Shift 89
                     </h3>
-                    <p>Mise à jour des licences Shift 89 sur des casques HoloLens 2. Licence introuvable, car liée à chaque compte : nombreux échanges avec le service client, création d'un compte générique et recréation de l'arborescence qui avait disparu.</p>
+                    <p>Réinstallation des casques HoloLens 2 de A à Z, paramétrage dans Intune, installation de Shift 89 et mise à jour des licences. Licence introuvable, car liée à chaque compte : nombreux échanges avec l'éditeur (visio + mails), création d'un compte générique et recréation de l'arborescence qui avait disparu. Création de tutoriels.</p>
                 </div>
                 <span class="click-hint">Cliquez pour plus de détails</span>
             </div>
 
-            <div id="projet-bastion" class="project-card reveal delay-5" data-project="true" data-title="Bastion informatique (Apache Guacamole)"
+            <div id="projet-bastion" class="project-card reveal delay-5" data-project="true" data-image2="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTUwIiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjE1MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTI1LjAwIDI3LjAwKSBzY2FsZSgyLjkxNjcpIj48cGF0aCBmaWxsPSIjMDAwMDAwIiBkPSJNMCAwbDExLjk1NSAyNEwyNCAwem0xMy4zNjYgNC44MjdoMS4zOTN2MS4zOGgtMS4zOTN6bS0yLjc3IDUuNTY5SDkuMjJWOC45OTNoMS4zODl6bTAtMi4wODdIOS4yMlY2LjkwNmgxLjM4OXptMC0yLjA4Nkg5LjIyVjQuODE5aDEuMzg5em0yLjA4NyA2LjI2M2gtMS4zNzdWMTEuMDhoMS4zODh6bTAtMi4wOWgtMS4zNzdWOC45OTNoMS4zODh6bTAtMi4wODdoLTEuMzc3VjYuOTA2aDEuMzg4em0wLTIuMDg2aC0xLjM3N1Y0LjgxOWgxLjM4OHptLjY4My42ODNoMS4zOTN2MS4zODloLTEuMzkzem0wIDMuNDc1VjguOTkzaDEuMzg5djEuMzg4WiIvPjwvZz48dGV4dCB4PSIxNjAuMCIgeT0iMTI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMzMzQxNTUiPkhhc2hpQ29ycCBWYXVsdDwvdGV4dD48L3N2Zz4="
+    data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405942/Apache_Guacamole_logo_srzxvh.png" data-image-caption="Apache Guacamole (bastion) et HashiCorp Vault (coffre-fort)" data-title="Bastion informatique (Apache Guacamole)"
                 data-status="Terminé" data-year="2026"
                 data-module="Alternance BTS SIO 2ème année – Hall 32 · Bloc 2 (D1, D2, D3)"
                 data-description="Étude du projet, choix de la solution Apache Guacamole puis mise en place de celle-ci. Sécurisation de la VM et de l'accès web (reverse proxy, HTTPS, MFA). Étude d'une liaison entre le bastion et un coffre-fort, puis mise en place de celui-ci avec HashiCorp Vault."
@@ -454,7 +460,7 @@
     data-contributions="Sécurisation d'une VM|Travail en mode projet"
                 data-tech="Apache Guacamole,HashiCorp Vault,Reverse proxy,HTTPS,MFA,PAM">
                 <div class="project-image" aria-hidden="true">
-                    <img src="images/bastion.svg" alt="Bastion informatique et coffre-fort">
+                    <img src="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405942/Apache_Guacamole_logo_srzxvh.png" alt="Bastion informatique et coffre-fort">
                 </div>
                 <div class="project-content">
                     <h3>
@@ -466,7 +472,8 @@
                 <span class="click-hint">Cliquez pour plus de détails</span>
             </div>
 
-            <div id="projet-resa-salle" class="project-card reveal delay-6" data-project="true" data-title="Automatisation de la réservation de salle"
+            <div id="projet-resa-salle" class="project-card reveal delay-6" data-project="true"
+    data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405942/microsoft_power_automate_logo_ehcgwm.png" data-image-caption="Microsoft Power Automate — flux de réservation de salle" data-title="Automatisation de la réservation de salle"
                 data-status="Terminé" data-year="2026"
                 data-module="Alternance BTS SIO 2ème année – Hall 32 · Bloc 3 (D1, D2, D3)"
                 data-description="Création d'un flux Power Automate et d'une application web pour automatiser la réservation de salle, avec planning, cahier des charges et tutoriels. Choix final : application web."
@@ -482,7 +489,7 @@
     data-contributions="Montée en compétences sur Power Automate|Travail en mode projet"
                 data-tech="Power Automate,Application web,Automatisation">
                 <div class="project-image" aria-hidden="true">
-                    <img src="images/resa-salle.svg" alt="Flux Power Automate et application web">
+                    <img src="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405942/microsoft_power_automate_logo_ehcgwm.png" alt="Flux Power Automate et application web">
                 </div>
                 <div class="project-content">
                     <h3>
@@ -494,7 +501,8 @@
                 <span class="click-hint">Cliquez pour plus de détails</span>
             </div>
 
-            <div id="projet-zabbix" class="project-card reveal delay-7" data-project="true" data-title="Supervision Zabbix"
+            <div id="projet-zabbix" class="project-card reveal delay-7" data-project="true"
+    data-image="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405839/zabbix_dgqcqe.svg" data-image-caption="Zabbix — outil de supervision" data-title="Supervision Zabbix"
                 data-status="En cours" data-year="2026"
                 data-module="Alternance BTS SIO 2ème année – Hall 32 · Bloc 2 (D2)"
                 data-description="Mise en place de l'outil de supervision Zabbix. Test avec un PC puis déploiement de différents modèles d'agent."
@@ -505,7 +513,7 @@
     data-hours="~5h"
                 data-tech="Zabbix,Supervision,Agents">
                 <div class="project-image" aria-hidden="true">
-                    <img src="images/zabbix.svg" alt="Supervision Zabbix et agents">
+                    <img src="https://res.cloudinary.com/dynbrtfxs/image/upload/v1797405839/zabbix_dgqcqe.svg" alt="Supervision Zabbix et agents">
                 </div>
                 <div class="project-content">
                     <h3>
